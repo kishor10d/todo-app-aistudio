@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "A focused task planner with categories, priority levels, SQLite persistence, and light/dark theme support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
